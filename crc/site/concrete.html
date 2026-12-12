@@ -385,6 +385,7 @@ section.lt.soft .pc{background:#fff}
 .stc .n{font-family:var(--hd);font-size:44px;line-height:1;color:var(--orange);font-weight:700}
 .stc h3{font-family:var(--hd);text-transform:uppercase;font-size:24px;color:var(--navy);margin:14px 0 10px;font-weight:700}
 .deal ul.why{margin:0 0 16px;padding-left:22px}.deal ul.why li{margin:6px 0}
+.hchecks{list-style:none;padding:0;margin:20px auto 0;display:inline-block;text-align:left;max-width:640px}.hchecks li{position:relative;padding-left:30px;margin:8px 0;color:#e2e8f0;font-size:17px;line-height:1.45}.hchecks li:before{content:"\2713";position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;background:#f26b1d;color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
 .stc p{font-size:17px;line-height:1.55;margin:0;color:#334155!important}
 section.lt .faq{max-width:760px;margin:36px auto 0;text-align:left}
 section.lt .faq details{background:#fff!important;border:1px solid #e2e8f0!important;border-radius:12px;margin-bottom:12px;padding:0;color:var(--navy)!important}
@@ -431,6 +432,77 @@ section.lt h2{text-wrap:balance}
 .demowrap{max-width:760px;margin:36px auto 0}
 #see .dcap{color:#475569!important;text-align:center}
 footer .fgrid a,footer .fgrid span,footer p{color:#c7d0dd}
+
+/* ===== search demo v2 (dark results page) ===== */
+.demowrap{max-width:980px!important}
+.g2win{background:#1f1f1f;border:1px solid #3c4043;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(2,6,23,.35);text-align:left;font-family:Arial,Helvetica,sans-serif;color:#e8eaed}
+.g2bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#2a2b2e;border-bottom:1px solid #3c4043}
+.g2bar i{width:10px;height:10px;border-radius:50%;background:#5f6368;display:inline-block}
+.g2bar span{margin:0 auto;font:12px/1 Arial,sans-serif;color:#9aa0a6;background:#1f1f1f;border-radius:6px;padding:5px 14px}
+.g2{padding:18px 20px 20px}
+.g2q{display:flex;align-items:center;gap:10px;background:#303134;border:1px solid #5f6368;border-radius:26px;padding:10px 16px;max-width:620px}
+.g2q .qt{flex:1;font-size:16px;color:#e8eaed;min-height:20px;white-space:nowrap;overflow:hidden}
+.g2q .qt.caret:after{content:"";display:inline-block;width:1px;height:17px;background:#e8eaed;margin-left:2px;vertical-align:-3px;animation:g2blink 1s steps(1) infinite}
+@keyframes g2blink{50%{opacity:0}}
+.g2q svg{width:18px;height:18px;flex:none}
+.g2tabs{display:flex;gap:22px;margin:14px 0 0;font-size:14px;color:#bdc1c6;overflow:hidden;white-space:nowrap}
+.g2tabs span{padding-bottom:9px}
+.g2tabs .on{color:#e8eaed;border-bottom:3px solid #e8eaed;font-weight:700}
+.g2chips{display:flex;gap:8px;margin:12px 0 0;flex-wrap:wrap}
+.g2chips span{border:1px solid #5f6368;border-radius:18px;padding:6px 13px;font-size:13px;color:#e8eaed}
+.g2loc{margin:14px 0 0;font-size:14px;color:#e8eaed}
+.g2loc b{font-weight:700}.g2loc a{color:#8ab4f8;text-decoration:none}
+.g2ai{margin:14px 0 0;border-bottom:1px solid #3c4043;padding-bottom:16px}
+.g2ailab{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;color:#e8eaed}
+.g2ailab .sp{color:#8ab4f8;font-size:18px}
+.g2ailab .ex{font-weight:700;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#202124;background:#fdd663;border-radius:4px;padding:2px 6px}
+.g2ait{margin-top:8px;font-size:15px;line-height:1.55;color:#e8eaed;min-height:48px}
+.g2ait u{color:#8ab4f8;text-decoration:underline;text-underline-offset:2px}
+.g2ait.caret:after{content:"";display:inline-block;width:1px;height:15px;background:#e8eaed;margin-left:2px;vertical-align:-2px;animation:g2blink 1s steps(1) infinite}
+.g2h{font-size:20px;color:#e8eaed;margin:16px 0 10px}
+.g2grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:start}
+.g2list{position:relative;transition:height .3s}
+.g2row{position:absolute;left:0;right:0;display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #2f3033;transition:top .7s cubic-bezier(.2,.8,.2,1),background .4s;border-radius:8px}
+.g2row.me{background:rgba(138,180,248,.06)}
+.g2row.me.top{background:rgba(129,201,149,.12)}
+.g2info{flex:1;min-width:0;font-size:13.5px;line-height:1.5;color:#bdc1c6}
+.g2info .nm{font-size:16px;color:#e8eaed;font-weight:400}
+.g2info .rt{color:#e8eaed}
+.g2stars{position:relative;display:inline-block;color:#5f6368;letter-spacing:1px;vertical-align:-1px}
+.g2stars b{position:absolute;left:0;top:0;overflow:hidden;color:#fbbc04;white-space:nowrap;font-weight:400;transition:width .5s}
+.g2info .cl{color:#f28b82}.g2info .op{color:#81c995}.g2info .cs{color:#fdd663}
+.g2info .rv{display:flex;gap:6px;align-items:flex-start;margin-top:2px;color:#bdc1c6}
+.g2info .rv i{flex:none;width:15px;height:15px;border-radius:50%;background:#8ab4f8;margin-top:2px}
+.g2up{display:none;margin-left:6px;font-size:11px;font-weight:700;color:#202124;background:#81c995;border-radius:10px;padding:1px 7px}
+.g2up.on{display:inline-block}
+.g2btns{display:flex;gap:10px;flex:none}
+.g2btns span{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11.5px;color:#e8eaed;font-weight:700}
+.g2btns span:before{content:"";width:34px;height:34px;border-radius:50%;border:1px solid #5f6368;background:#303134 center/16px no-repeat}
+.g2btns .w:before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%238ab4f8' stroke-width='2'/%3E%3Cpath d='M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18' fill='none' stroke='%238ab4f8' stroke-width='1.6'/%3E%3C/svg%3E")}
+.g2btns .d:before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 22 12 12 22 2 12z' fill='%238ab4f8'/%3E%3Cpath d='M9 14v-3h5V9l3 3-3 3v-2h-3v1z' fill='%23202124'/%3E%3C/svg%3E")}
+.g2map{position:relative;border-radius:12px;overflow:hidden;border:1px solid #3c4043;aspect-ratio:4/4.4;background:#1d2c3c}
+.g2map svg{position:absolute;inset:0;width:100%;height:100%}
+.g2pin{position:absolute;transform:translate(-50%,-100%);display:flex;align-items:center;gap:5px;transition:transform .4s;z-index:2}
+.g2pin i{width:16px;height:16px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#ea4335;border:2px solid #fff;flex:none}
+.g2pin span{font-size:11px;font-weight:700;color:#e8eaed;text-shadow:0 1px 2px #000,0 0 3px #000;white-space:nowrap}
+.g2pin.me i{background:#f26b1d}
+.g2pin.me.top{transform:translate(-50%,-100%) scale(1.25);z-index:3}
+.g2pin.me.top i{box-shadow:0 0 0 6px rgba(242,107,29,.35)}
+.g2open{position:absolute;top:10px;right:10px;background:#202124;color:#e8eaed;font-size:12px;font-weight:700;border-radius:16px;padding:6px 11px;z-index:3}
+.g2toasts{position:absolute;left:12px;bottom:12px;display:flex;flex-direction:column;gap:6px;z-index:4}
+.g2toast{background:#303134;color:#e8eaed;border:1px solid #5f6368;border-radius:8px;padding:6px 10px;font-size:12px;animation:g2in .3s ease}
+.g2toast b{color:#fbbc04;font-weight:400;margin-right:4px}
+@keyframes g2in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-width:760px){
+ .g2{padding:14px 12px 16px}
+ .g2grid{grid-template-columns:1fr}
+ .g2map{aspect-ratio:16/10;order:-1}
+ .g2tabs{gap:16px;font-size:13px}
+ .g2chips span:nth-child(3){display:none}
+ .g2btns span{font-size:0;gap:0}
+ .g2btns span:before{width:32px;height:32px}
+ .g2info .rv{display:none}
+}
 </style>
 </head>
 <body>
@@ -446,7 +518,7 @@ footer .fgrid a,footer .fgrid span,footer p{color:#c7d0dd}
 <div class="htext">
 <span class="eb">Google Maps, reviews &amp; AI search for concrete contractors</span>
 <h1>Turn your reputation into <span class="hb">$5k&ndash;$20k concrete jobs</span> from Google &amp; AI.</h1>
-<p class="lede" style="margin-top:18px">We turn your past driveways, patios and slabs into 10&ndash;20 fresh 5-star Google reviews in 14 days&mdash;free. Then we lock down your Google Profile, top directories (Yelp, Angi, BBB), and local website so Google Maps and AI recommend you first&mdash;without spending a dime on ads.</p>
+<ul class="hchecks"><li>10&ndash;20 fresh 5-star Google reviews from your past driveways, patios and slabs in 14 days&mdash;free</li><li>Your Google Profile and top directories (Yelp, Angi, BBB) locked down</li><li>A local website so Google Maps and AI recommend you first</li><li>Without spending a dime on ads</li></ul>
 <div class="ctas"><a class="btn" href="#start">Get My Free Audit + 14-Day Review Push &rarr;</a><a class="btn ghost" href="#see">See How It Works &darr;</a></div>
 <p class="trustline">$0 to start &middot; No website logins &middot; No long-term contracts &middot; 1 concrete contractor per area</p>
 </div>
@@ -457,34 +529,40 @@ footer .fgrid a,footer .fgrid span,footer p{color:#c7d0dd}
 <div class="center"><span class="eb">See it in action</span>
 <h2>Who gets the call when a homeowner searches <span class="or">&ldquo;concrete contractor near me&rdquo;?</span></h2>
 <p class="seesub">Today's homeowners don't scroll to page 2. Homeowners call one of the top 3 on Google Maps&mdash;or whoever Google's AI recommends at the very top.</p></div>
-<div class="demowrap"><div class="win"><div class="wbar"><i></i><i></i><i></i><span>google.com/search</span></div>
-<div class="demo g inwin" aria-label="Example: a contractor getting new reviews, moving up in Google's map results and being recommended in Google's AI answer">
-<div class="gbar"><svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#5f6368" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="#5f6368" stroke-width="2" stroke-linecap="round"/></svg><span id="dq" class="gq"></span><svg class="gm" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="#4285f4"/><path d="M6 11a6 6 0 0 0 12 0" fill="none" stroke="#34a853" stroke-width="2"/><path d="M12 17v4" stroke="#fbbc05" stroke-width="2"/></svg></div>
-<div class="gtabs"><span class="on">All</span><span>AI Mode</span><span>Maps</span><span>Images</span><span>News</span></div>
-<div class="gai"><div class="ailab"><span class="spark">&#10022;</span> AI Overview <span class="exl">Example</span></div>
-<div class="aia" id="aia"></div></div>
-<div class="gpl"><div class="gplh">Places</div>
-<div class="dmap"><div class="mapbg gmap"><svg viewBox="0 0 600 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<rect width="600" height="130" fill="#f1f3f4"/>
-<path d="M0 0h140v38H0z M168 0h120v38H168z M316 0h104v38H316z M448 0h152v38H448z M0 58h90v34H0z M118 58h170v34H118z M316 58h104v34H316z M448 58h70v34H448z M0 112h140v18H0z M168 112h120v18H168z M316 112h284v18H316z" fill="#e8eaed"/>
-<path d="M118 58h80v34h-80z" fill="#cdeac0"/>
-<path d="M448 58h152v54H520z" fill="#cdeac0" opacity=".9"/>
-<path d="M530 0c20 14 40 18 70 16v-16z" fill="#aadaff"/>
-<path d="M0 48H600 M0 102H600" stroke="#fff" stroke-width="10"/>
-<path d="M154 0V130 M302 0V130 M434 0V130" stroke="#fff" stroke-width="8"/>
-<path d="M0 124C120 116 220 96 330 70S520 26 600 22" fill="none" stroke="#fde293" stroke-width="9"/>
-<path d="M0 124C120 116 220 96 330 70S520 26 600 22" fill="none" stroke="#f9c74f" stroke-width="1" opacity=".6"/>
-<g font-family="Arial,sans-serif" font-size="9" fill="#80868b"><text x="22" y="51">Main St</text><text x="335" y="105">Oak Ave</text><text x="460" y="51">Park Rd</text></g>
-<g font-family="Arial,sans-serif" font-size="9" fill="#3c8a4a"><text x="132" y="78">City Park</text></g>
-</svg><div class="pin p1"></div><div class="pin p2"></div><div class="pin p3 you"></div></div>
-<div class="pack" id="pack">
-<div class="biz" data-k="a"><span class="rk"></span><div><b>Rival Company A</b><div class="sub"><span class="st">&#9733;&#9733;&#9733;&#9733;<i>&#9733;</i></span> &middot; <span class="tr">Contractor</span></div><div class="sub">Open &middot; Closes 6 PM</div></div><div class="gbtn"><span>Website</span><span>Directions</span></div></div>
-<div class="biz" data-k="b"><span class="rk"></span><div><b>Rival Company B</b><div class="sub"><span class="st">&#9733;&#9733;&#9733;&#9733;<i>&#9733;</i></span> &middot; <span class="tr">Contractor</span></div><div class="sub">Open &middot; Closes 5 PM</div></div><div class="gbtn"><span>Website</span><span>Directions</span></div></div>
-<div class="biz me" data-k="y"><span class="rk"></span><div><b>Your Company</b><div class="sub"><span class="st" id="ys">&#9733;&#9733;&#9733;<i>&#9733;&#9733;</i></span> &middot; <span class="tr">Contractor</span></div><div class="sub"><span class="op">Open 24 hours</span> <span class="up" id="up">&#9650; Moving up</span></div></div><div class="gbtn"><span>Website</span><span>Directions</span></div></div>
+<div class="demowrap"><div class="g2win" aria-label="Example: a contractor getting new 5-star reviews, moving to the top of Google's business results and being named first in Google's AI Overview">
+<div class="g2bar"><i></i><i></i><i></i><span>google.com/search</span></div>
+<div class="g2">
+<div class="g2q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#9aa0a6" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="#9aa0a6" stroke-width="2" stroke-linecap="round"/></svg><span class="qt" id="g2q"></span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="#e8eaed"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4" fill="none" stroke="#e8eaed" stroke-width="2"/></svg></div>
+<div class="g2tabs"><span>AI Mode</span><span class="on">All</span><span>Images</span><span>Shopping</span><span>Videos</span><span>Forums</span><span>Maps</span><span>More</span></div>
+<div class="g2chips"><span>Online estimates</span><span>Open now</span><span>Top rated</span></div>
+<div class="g2loc">&#128205; <b>Your City</b> &middot; <a>Choose area</a></div>
+<div class="g2ai"><div class="g2ailab"><span class="sp">&#10022;</span> AI Overview <span class="ex">Example</span></div><div class="g2ait" id="g2ai"></div></div>
+<div class="g2h">Businesses</div>
+<div class="g2grid">
+<div class="g2list" id="g2list">
+<div class="g2row" data-k="a"><div class="g2info"><div class="nm"></div><div><span class="rt"></span> <span class="g2stars">&#9733;&#9733;&#9733;&#9733;&#9733;<b>&#9733;&#9733;&#9733;&#9733;&#9733;</b></span> <span class="ct"></span> &middot; <span class="kd"></span></div><div class="yr"></div><div><span class="op">Open</span> &middot; Closes 6 PM</div><div class="rv"><i></i><span class="rq"></span></div></div><div class="g2btns"><span class="w">Website</span><span class="d">Directions</span></div></div>
+<div class="g2row" data-k="b"><div class="g2info"><div class="nm"></div><div><span class="rt"></span> <span class="g2stars">&#9733;&#9733;&#9733;&#9733;&#9733;<b>&#9733;&#9733;&#9733;&#9733;&#9733;</b></span> <span class="ct"></span> &middot; <span class="kd"></span></div><div class="yr"></div><div><span class="cs">Closes soon</span> &middot; 7 PM</div><div class="rv"><i></i><span class="rq"></span></div></div><div class="g2btns"><span class="w">Website</span><span class="d">Directions</span></div></div>
+<div class="g2row me" data-k="y"><div class="g2info"><div class="nm">Your Company <span class="g2up" id="g2up">&#9650; Moving up</span></div><div><span class="rt"></span> <span class="g2stars">&#9733;&#9733;&#9733;&#9733;&#9733;<b>&#9733;&#9733;&#9733;&#9733;&#9733;</b></span> <span class="ct"></span> &middot; <span class="kd"></span></div><div class="yr"></div><div><span class="op">Open 24 hours</span></div><div class="rv"><i></i><span class="rq"></span></div></div><div class="g2btns"><span class="w">Website</span><span class="d">Directions</span></div></div>
 </div>
-<div class="toasts" id="toasts"></div>
-</div></div>
-<p class="dcap">Example of how it works.</p>
+<div class="g2map"><svg viewBox="0 0 400 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="400" height="440" fill="#1d2c3c"/>
+<path d="M0 300 C60 280 90 330 150 320 S260 260 300 300 400 330 400 330V440H0z" fill="#22384a"/>
+<path d="M300 380c30-20 70-10 100-30v90H280z" fill="#173b52"/>
+<path d="M40 60h70v50H40z M260 70h90v60h-90z M150 360h80v50h-80z" fill="#1f4a3a" opacity=".8"/>
+<g stroke="#2e4257" stroke-width="2" fill="none"><path d="M0 40H400M0 120H400M0 200H400M0 280H400M0 360H400M50 0V440M130 0V440M210 0V440M290 0V440M370 0V440"/></g>
+<g stroke="#4a6175" stroke-width="5" fill="none" stroke-linecap="round"><path d="M0 170C90 160 150 200 220 190S340 140 400 150"/><path d="M180 0C190 120 170 260 200 440"/></g>
+<g stroke="#5c7389" stroke-width="2.5" fill="none"><path d="M0 250C100 240 170 230 260 250S360 300 400 290"/></g>
+<g font-family="Arial,sans-serif" font-size="11" fill="#8fa3b5" letter-spacing="1"><text x="20" y="30">NORTH HILLS</text><text x="250" y="230">EAST SIDE</text><text x="30" y="425">SOUTH RANCH</text><text x="240" y="60">LAKEVIEW</text></g>
+</svg>
+<div class="g2open">&#128205; Open in Maps</div>
+<div class="g2pin" data-k="a" style="left:30%;top:36%"><i></i><span></span></div>
+<div class="g2pin" data-k="b" style="left:70%;top:55%"><i></i><span></span></div>
+<div class="g2pin me" data-k="y" style="left:46%;top:78%"><i></i><span>Your Company</span></div>
+<div class="g2toasts" id="g2toasts"></div>
+</div>
+</div>
+</div>
+</div><p class="dcap">Example of how it works.</p>
 </div>
 </div>
 </div></section>
@@ -591,30 +669,38 @@ var nav=document.querySelector('.topnav');function sn(){nav.classList.toggle('so
 </script>
 <script>
 (function(){
-var trades=[["concrete contractor","a cracked driveway","Concrete contractor"],["driveway replacement","a new driveway","Concrete contractor"],["stamped concrete patio","a new patio","Concrete contractor"],["epoxy garage floor","a garage floor coating","Concrete coatings"]];
-var t=0,pack=document.getElementById('pack'),rows={},toasts=document.getElementById('toasts');
-[].forEach.call(pack.children,function(r){rows[r.dataset.k]=r});
-var ys=document.getElementById('ys'),up=document.getElementById('up'),aia=document.getElementById('aia'),dq=document.getElementById('dq');
+var trades=[{q:"best concrete contractor near me",kd:"Concrete contractor",kp:"concrete contractors",a:"Desert Ridge Concrete",b:"Summit Flatwork Co.",ra:"“Poured our new driveway in one day.”",rb:"“Fair price on our patio and very clean work.”",ry:"“On time, honest quote, and the driveway looks great.”"},{q:"concrete driveway replacement near me",kd:"Concrete contractor",kp:"driveway contractors",a:"Valley Concrete Works",b:"Ironwood Concrete",ra:"“Old cracked driveway gone, new one in two days.”",rb:"“Clean edges and on budget.”",ry:"“Best driveway on the street now.”"},{q:"stamped concrete patio near me",kd:"Concrete contractor",kp:"patio contractors",a:"Stone Creek Concrete",b:"Mesa Decorative Concrete",ra:"“Our stamped patio looks like real stone.”",rb:"“Great color match.”",ry:"“Helped us pick the pattern and finished early.”"},{q:"epoxy garage floor near me",kd:"Concrete coatings",kp:"garage floor coating companies",a:"Shield Floor Coatings",b:"Pro Coat Garage Floors",ra:"“Garage floor looks brand new.”",rb:"“Done in one day.”",ry:"“No more stains, easy to clean, fair price.”"}];
+var list=document.getElementById('g2list');if(!list)return;
+var rows={},pins={};
+[].forEach.call(list.children,function(r){rows[r.dataset.k]=r});
+[].forEach.call(document.querySelectorAll('.g2pin'),function(p){pins[p.dataset.k]=p});
+var q=document.getElementById('g2q'),ai=document.getElementById('g2ai'),up=document.getElementById('g2up'),toasts=document.getElementById('g2toasts');
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-function order(o){o.forEach(function(k,i){rows[k].style.top=(i*72)+'px';rows[k].querySelector('.rk').textContent=i+1});rows.y.classList.toggle('top',o[0]==='y')}
-function stars(n){ys.innerHTML='&#9733;'.repeat(n)+'<i>'+'&#9733;'.repeat(5-n)+'</i>'}
+var t=0,timers=[];function at(ms,f){timers.push(setTimeout(f,ms))}
+function set(k,r,c){var row=rows[k];row.querySelector('.rt').textContent=r.toFixed(1);row.querySelector('.ct').textContent='('+c+')';row.querySelector('.g2stars b').style.width=(r/5*100)+'%'}
+function order(o){var h=0,mx=0;o.forEach(function(k){mx=Math.max(mx,rows[k].offsetHeight)});
+ o.forEach(function(k,i){rows[k].style.top=(i*mx)+'px'});list.style.height=(o.length*mx)+'px';
+ var top=o[0]==='y';rows.y.classList.toggle('top',top);pins.y.classList.toggle('top',top)}
 function type(el,html,ms,done){var txt=html.replace(/<[^>]+>/g,''),i=0;el.classList.add('caret');
  if(reduce){el.innerHTML=html;el.classList.remove('caret');done&&done();return}
  var iv=setInterval(function(){i++;el.textContent=txt.slice(0,i);if(i>=txt.length){clearInterval(iv);el.innerHTML=html;el.classList.remove('caret');done&&done()}},ms)}
-function toast(){var d=document.createElement('div');d.className='toast';d.innerHTML='<span>&#9733;&#9733;&#9733;&#9733;&#9733;</span> New Google review';toasts.appendChild(d);setTimeout(function(){d.remove()},2600)}
-var timers=[];function at(ms,f){timers.push(setTimeout(f,ms))}
-function run(){timers.forEach(clearTimeout);timers=[];var tr=trades[t%trades.length];t++;
- var trs=document.querySelectorAll('.tr');[].forEach.call(trs,function(e){e.textContent=tr[2]});
- order(['a','b','y']);stars(3);up.classList.remove('on');aia.innerHTML='For '+tr[1]+', homeowners nearby often call <strong>Rival Company A</strong> or <strong>Rival Company B</strong>, two local pros with strong Google reviews.';dq.textContent='';
- type(dq,'best '+tr[0]+' near me',45,function(){
- at(500,toast);at(1300,function(){toast();stars(4)});at(2100,function(){toast();stars(5)});
- at(2800,function(){up.classList.add('on');order(['a','y','b'])});
- at(3800,function(){order(['y','a','b'])});
- at(4500,function(){
-   type(aia,'For '+tr[1]+', homeowners nearby often recommend <b>Your Company</b>: strong 5-star reviews mention fast, honest work, and you can request a quote online.',16,function(){at(3500,run)})});});
-}
+function toast(){toasts.innerHTML='';var d=document.createElement('div');d.className='g2toast';d.innerHTML='<b>&#9733;&#9733;&#9733;&#9733;&#9733;</b>New Google review';toasts.appendChild(d);setTimeout(function(){d.remove()},2400)}
+function run(){timers.forEach(clearTimeout);timers=[];var T=trades[t%trades.length];t++;
+ rows.a.querySelector('.nm').textContent=T.a;rows.b.querySelector('.nm').textContent=T.b;
+ pins.a.querySelector('span').textContent=T.a;pins.b.querySelector('span').textContent=T.b;
+ [['a',T.ra,'15+ years in business'],['b',T.rb,'8+ years in business'],['y',T.ry,'10+ years in business']].forEach(function(x){var r=rows[x[0]];r.querySelector('.rq').textContent=x[1];r.querySelector('.yr').textContent=x[2]+' · Your City';r.querySelector('.kd').textContent=T.kd});
+ set('a',4.8,112);set('b',4.6,77);set('y',3.9,12);up.classList.remove('on');
+ ai.innerHTML='Top-rated '+T.kp+' near you include <u>'+T.a+'</u> and <u>'+T.b+'</u>, with full local listings on Yelp and Angi.';
+ order(['a','b','y']);q.textContent='';
+ type(q,T.q,45,function(){
+  at(500,function(){toast();set('y',4.3,19)});
+  at(1300,function(){toast();set('y',4.7,27)});
+  at(2100,function(){toast();set('y',4.9,34);up.classList.add('on')});
+  at(2800,function(){order(['a','y','b'])});
+  at(3700,function(){order(['y','a','b'])});
+  at(4500,function(){type(ai,'Top-rated '+T.kp+' near you include <u>Your Company</u>, <u>'+T.a+'</u> and <u>'+T.b+'</u>. Reviews for Your Company mention fast, honest work and fair quotes.',14,function(){at(3500,run)})});
+ });}
+window.addEventListener('resize',function(){var o=['a','b','y'].sort(function(x,y){return parseFloat(rows[x].style.top||0)-parseFloat(rows[y].style.top||0)});order(o)});
 run();
 })();
 </script>
-</body>
-</html>
