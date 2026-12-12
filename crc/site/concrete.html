@@ -511,9 +511,9 @@ section.su.pb{padding:60px 0!important;background:#0b1424!important;border:1px s
 .g2map{position:relative;border-radius:12px;overflow:hidden;border:1px solid #3c4043;aspect-ratio:4/4.4;background:#1d2c3c}
 .g2map svg{position:absolute;inset:0;width:100%;height:100%}
 .g2pin{position:absolute;transform:translate(-50%,-100%);display:flex;align-items:center;gap:5px;transition:transform .4s;z-index:2}
-.g2pin i{width:16px;height:16px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#ea4335;border:2px solid #fff;flex:none}
-.g2pin span{font-size:11px;font-weight:700;color:#e8eaed;text-shadow:0 1px 2px #000,0 0 3px #000;white-space:nowrap}
-.g2pin.me i{background:#f26b1d}
+.g2pin i{position:relative;width:18px;height:18px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#e5533d;border:1.5px solid #8c2a1c;flex:none;box-shadow:0 2px 3px rgba(0,0,0,.5)}.g2pin i:after{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#1b1b1b}.g2pin.x{z-index:1}.g2pin.x i{width:14px;height:14px}.g2pin.x i:after{width:4px;height:4px;margin:-2px 0 0 -2px}.g2zoom{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;background:#202124;border-radius:8px;overflow:hidden;z-index:4}.g2zoom span{width:28px;height:28px;display:flex;align-items:center;justify-content:center;color:#e8eaed;font:600 18px Arial,sans-serif}.g2zoom span+span{border-top:1px solid #3c4043}
+.g2pin span{font-size:12px;font-weight:600;color:#e8eaed;text-shadow:0 1px 2px #000,0 0 3px #000;white-space:nowrap}
+.g2pin.me i{background:#f26b1d;border-color:#fff}.g2pin.me i:after{background:#fff}
 .g2pin.me.top{transform:translate(-50%,-100%) scale(1.25);z-index:3}
 .g2pin.me.top i{box-shadow:0 0 0 6px rgba(242,107,29,.35)}
 .g2open{position:absolute;top:10px;right:10px;background:#202124;color:#e8eaed;font-size:12px;font-weight:700;border-radius:16px;padding:6px 11px;z-index:3}
@@ -525,6 +525,8 @@ section.su.pb{padding:60px 0!important;background:#0b1424!important;border:1px s
  .g2{padding:14px 12px 16px}
  .g2grid{grid-template-columns:1fr}
  .g2map{aspect-ratio:16/10;order:-1}
+ .g2pin.xm,.g2zoom{display:none}
+ .g2pin span{font-size:11px}
  .g2tabs{gap:16px;font-size:13px}
  .g2chips span:nth-child(3){display:none}
  .g2btns span{font-size:0;gap:0}
@@ -573,19 +575,39 @@ section.su.pb{padding:60px 0!important;background:#0b1424!important;border:1px s
 <div class="g2row me" data-k="y"><div class="g2info"><div class="nm">Your Company <span class="g2up" id="g2up">&#9650; Moving up</span></div><div><span class="rt"></span> <span class="g2stars">&#9733;&#9733;&#9733;&#9733;&#9733;<b>&#9733;&#9733;&#9733;&#9733;&#9733;</b></span> <span class="ct"></span> &middot; <span class="kd"></span></div><div class="yr"></div><div><span class="op">Open 24 hours</span></div><div class="rv"><i></i><span class="rq"></span></div></div><div class="g2btns"><span class="w">Website</span><span class="d">Directions</span></div></div>
 </div>
 <div class="g2map"><svg viewBox="0 0 400 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<rect width="400" height="440" fill="#1d2c3c"/>
-<path d="M0 300 C60 280 90 330 150 320 S260 260 300 300 400 330 400 330V440H0z" fill="#22384a"/>
-<path d="M300 380c30-20 70-10 100-30v90H280z" fill="#173b52"/>
-<path d="M40 60h70v50H40z M260 70h90v60h-90z M150 360h80v50h-80z" fill="#1f4a3a" opacity=".8"/>
-<g stroke="#2e4257" stroke-width="2" fill="none"><path d="M0 40H400M0 120H400M0 200H400M0 280H400M0 360H400M50 0V440M130 0V440M210 0V440M290 0V440M370 0V440"/></g>
-<g stroke="#4a6175" stroke-width="5" fill="none" stroke-linecap="round"><path d="M0 170C90 160 150 200 220 190S340 140 400 150"/><path d="M180 0C190 120 170 260 200 440"/></g>
-<g stroke="#5c7389" stroke-width="2.5" fill="none"><path d="M0 250C100 240 170 230 260 250S360 300 400 290"/></g>
-<g font-family="Arial,sans-serif" font-size="11" fill="#8fa3b5" letter-spacing="1"><text x="20" y="30">NORTH HILLS</text><text x="250" y="230">EAST SIDE</text><text x="30" y="425">SOUTH RANCH</text><text x="240" y="60">LAKEVIEW</text></g>
+<rect width="400" height="440" fill="#1b2533"/>
+<path d="M0 0h70c-10 40 20 70 0 110-15 30 10 60-10 90-20 30-10 60-60 70z" fill="#1f3a3a"/>
+<path d="M400 0v140c-30-10-40-40-70-50-20-8-30-40-20-90z" fill="#24313b"/>
+<path d="M330 440c10-40 40-60 70-70v70z" fill="#1f3a3a"/>
+<path d="M0 330c30 0 50 30 40 60-5 20 10 40 20 50H0z" fill="#22303c"/>
+<rect x="110" y="300" width="34" height="22" rx="3" fill="#1f4034"/>
+<rect x="250" y="110" width="28" height="20" rx="3" fill="#1f4034"/>
+<rect x="88" y="150" width="20" height="26" rx="3" fill="#1f4034"/>
+<rect x="300" y="300" width="24" height="18" rx="3" fill="#1f4034"/>
+<rect x="170" y="60" width="22" height="16" rx="3" fill="#1f4034"/>
+<path d="M228 318c14-8 34-6 40 6s-4 26-20 28-30-4-32-14 4-14 12-20z" fill="#24406a"/>
+<path d="M166 14 L252 12.9 M0 27 L400 24.4 M129 40 L236 39.2 M0 53 L400 50.2 M108 66 L195 63.4 M57 79 L217 81.0 M0 92 L400 92.8 M0 105 L400 105.5 M34 118 L151 120.9 M0 131 L400 130.5 M0 144 L400 144.4 M146 157 L307 158.1 M182 170 L270 168.1 M0 183 L400 183.4 M0 196 L400 196.0 M0 209 L400 210.7 M0 222 L400 224.5 M199 235 L310 233.5 M0 248 L400 245.5 M0 261 L400 261.0 M0 274 L400 273.7 M0 287 L400 284.4 M0 300 L400 298.0 M0 313 L400 315.6 M142 326 L295 328.8 M0 339 L400 340.7 M0 352 L400 351.0 M0 365 L400 365.0 M69 378 L209 375.4 M187 391 L356 392.2 M0 404 L400 402.9 M0 417 L400 418.1 M0 430 L400 431.3 M12 40 L11.1 400 M25 0 L23.0 380 M38 20 L35.4 440 M51 40 L52.4 380 M64 40 L66.5 440 M77 40 L75.0 400 M90 40 L92.3 400 M103 20 L104.2 380 M116 0 L118.7 440 M129 0 L127.1 440 M142 0 L139.1 400 M155 0 L153.7 380 M168 20 L168.2 440 M181 0 L182.1 380 M194 40 L196.4 380 M207 0 L206.4 380 M220 0 L220.8 440 M233 0 L230.4 380 M246 20 L244.0 440 M259 0 L256.6 440 M272 0 L274.7 440 M285 40 L287.2 440 M298 20 L298.8 400 M311 0 L310.8 380 M324 40 L327.0 380 M337 0 L336.9 440 M350 20 L347.6 400 M363 0 L362.9 440 M376 20 L374.2 440 M389 0 L390.1 400" stroke="#263447" stroke-width=".9" fill="none"/>
+<path d="M0 40 L60 43.8 M0 66 L60 68.9 M0 92 L60 93.6 M0 118 L60 116.1 M0 144 L60 142.9 M0 170 L60 167.3 M0 196 L60 198.2 M0 222 L60 222.3 M0 248 L60 250.2 M0 274 L60 272.6 M0 300 L60 297.8 M0 326 L60 328.5 M330 150 L400 153.9 M330 174 L400 176.8 M330 198 L400 200.4 M330 222 L400 224.5 M330 246 L400 247.9 M330 270 L400 267.8 M330 294 L400 294.1 M330 318 L400 316.8 M330 342 L400 338.2 M330 366 L400 362.2" stroke="#263447" stroke-width=".9" fill="none"/>
+<path d="M0 92 L400 86 M20 170 L400 168 M40 246 L380 250 M0 322 L330 326 M118 0 L114 440 M206 20 L210 440 M292 30 L288 420 M60 40 C120 80 160 60 206 100 M330 120 L400 70" stroke="#3a4b63" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M150 0 C160 80 180 140 200 200 S230 330 222 440 M400 30 C330 80 280 120 250 170 S170 260 60 300 S10 360 0 380 M222 360 C260 350 300 360 340 400" stroke="#56697f" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+<path d="M150 0 C160 80 180 140 200 200 S230 330 222 440 M400 30 C330 80 280 120 250 170 S170 260 60 300 S10 360 0 380 M222 360 C260 350 300 360 340 400" stroke="#6a7e93" stroke-width="1" fill="none" stroke-linecap="round"/>
+<g transform="translate(171 120)"><path d="M-8 -7h16v6c0 5-4 8-8 10-4-2-8-5-8-10z" fill="#3b5c9e" stroke="#e8eaed" stroke-width="1"/><text y="2" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#fff">7</text></g>
+<g transform="translate(214 300)"><path d="M-8 -7h16v6c0 5-4 8-8 10-4-2-8-5-8-10z" fill="#3b5c9e" stroke="#e8eaed" stroke-width="1"/><text y="2" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#fff">7</text></g>
+<g transform="translate(300 128)"><path d="M-8 -7h16v6c0 5-4 8-8 10-4-2-8-5-8-10z" fill="#3b5c9e" stroke="#e8eaed" stroke-width="1"/><text y="2" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#fff">22</text></g>
+<g transform="translate(110 278)"><path d="M-8 -7h16v6c0 5-4 8-8 10-4-2-8-5-8-10z" fill="#3b5c9e" stroke="#e8eaed" stroke-width="1"/><text y="2" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#fff">22</text></g>
+<g transform="translate(118 60)"><rect x="-10" y="-6" width="20" height="12" rx="6" fill="#2a3442" stroke="#8a9bb0" stroke-width=".8"/><text y="3" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#cfd8e3">410</text></g>
+<g transform="translate(250 248)"><rect x="-10" y="-6" width="20" height="12" rx="6" fill="#2a3442" stroke="#8a9bb0" stroke-width=".8"/><text y="3" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#cfd8e3">580</text></g>
+<g transform="translate(292 200)"><rect x="-10" y="-6" width="20" height="12" rx="6" fill="#2a3442" stroke="#8a9bb0" stroke-width=".8"/><text y="3" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#cfd8e3">312</text></g>
+<g transform="translate(60 168)"><rect x="-10" y="-6" width="20" height="12" rx="6" fill="#2a3442" stroke="#8a9bb0" stroke-width=".8"/><text y="3" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="#cfd8e3">155</text></g>
+<g font-family="Arial,sans-serif" font-size="8.5" fill="#8da0b6" letter-spacing=".8" font-weight="600"><text x="20" y="22">PINE CANYON</text><text x="150" y="22">CEDAR HEIGHTS</text><text x="78" y="118">MAPLE GROVE</text><text x="232" y="150">LAKEVIEW</text><text x="258" y="222">EAST SIDE</text><text x="70" y="214">WEST PARK</text><text x="140" y="266">OLD TOWN</text><text x="24" y="360">SOUTH RANCH</text><text x="250" y="392">RIVER BEND</text><text x="300" y="64">NORTHGATE</text></g>
+<text x="300" y="352" font-family="Arial,sans-serif" font-size="13" fill="#c9d3df" font-weight="600">Riverside</text>
 </svg>
 <div class="g2open">&#128205; Open in Maps</div>
+<div class="g2pin x" style="left:22%;top:20%"><i></i></div><div class="g2pin x xm" style="left:58%;top:16%"><i></i></div><div class="g2pin x xm" style="left:80%;top:27%"><i></i></div><div class="g2pin x xm" style="left:66%;top:40%"><i></i></div><div class="g2pin x" style="left:14%;top:56%"><i></i></div><div class="g2pin x" style="left:40%;top:47%"><i></i></div><div class="g2pin x" style="left:86%;top:47%"><i></i></div><div class="g2pin x xm" style="left:56%;top:66%"><i></i></div><div class="g2pin x xm" style="left:26%;top:90%"><i></i></div><div class="g2pin x" style="left:78%;top:84%"><i></i></div><div class="g2pin x xm" style="left:90%;top:70%"><i></i></div>
 <div class="g2pin" data-k="a" style="left:30%;top:36%"><i></i><span></span></div>
 <div class="g2pin" data-k="b" style="left:70%;top:55%"><i></i><span></span></div>
 <div class="g2pin me" data-k="y" style="left:46%;top:78%"><i></i><span>Your Company</span></div>
+<div class="g2zoom"><span>+</span><span>&minus;</span></div>
 <div class="g2toasts" id="g2toasts"></div>
 </div>
 </div>
